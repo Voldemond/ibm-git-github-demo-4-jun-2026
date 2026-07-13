@@ -10,6 +10,7 @@ import lombok.NoArgsConstructor;
  * Department entity — owned by the Model Engineer on Team Department.
  *
  * TODO (Lab): Add a `costCenterCode` (String) field.
+ * Todo: Completed
  */
 @Entity
 @Table(name = "departments")
