@@ -28,4 +28,7 @@ public class Department {
     private String location;
 
     private Integer headCount;
+    
+    @NotBlank(message = "costCenterCode is required")
+    private String costCenterCode;
 }
