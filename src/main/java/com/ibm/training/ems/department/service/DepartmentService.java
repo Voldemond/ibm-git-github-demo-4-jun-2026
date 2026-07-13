@@ -47,7 +47,7 @@ public class DepartmentService {
 	}
 
 	// Add your new method here.
-
+	// Rushi Changes -Team 2
 	public long getTotalDepartments() {
 		return repository.count();
 	}
