@@ -3,6 +3,7 @@ package com.ibm.training.ems.department.repository;
 import com.ibm.training.ems.department.model.Department;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
+import java.util.Optional;
 
 /**
  * Data access layer for Department — owned by the Repository Engineer on Team Department.
@@ -14,7 +15,6 @@ import org.springframework.stereotype.Repository;
  */
 @Repository
 public interface DepartmentRepository extends JpaRepository<Department, Long> {
-
-	Department findByName(String name);
-
+	Optional<Department> findByName(String name);
+	
 }
