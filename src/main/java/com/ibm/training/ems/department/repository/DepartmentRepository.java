@@ -15,6 +15,6 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface DepartmentRepository extends JpaRepository<Department, Long> {
 
-    // Add your custom finder method here.
+	Department findByName(String name);
 
 }
